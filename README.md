@@ -1,7 +1,5 @@
 # Film{IN}hos
 
-Aplicação React para a tarefa inspirada no Letterboxd.
-
 ## Como rodar
 
 ```bash
@@ -9,7 +7,7 @@ npm install
 npm run dev
 ```
 
-A API usada é `https://tarefaapi.onrender.com/api/v1` (já configurada em `src/api/client.js`).
+A API usada é `https://tarefaapi.onrender.com/api/v1`.
 
 ## Estrutura
 
@@ -36,9 +34,3 @@ src/
 | `/minhas-reviews` | Lista paginada das próprias reviews, editar/deletar | sim |
 | `/usuarios/:id` | Perfil público de outro usuário | não |
 | `/login`, `/cadastro` | Autenticação | não |
-
-## Observações
-
-- O token de acesso é salvo em `localStorage` (`filminhos_token`) e enviado como `Authorization: Bearer <token>` nas rotas que precisam.
-- `POST /reviews` faz upsert por (usuário, filme) — é usado tanto para criar quanto editar a review do próprio usuário na página do filme.
-- Nenhum CSS foi aplicado ainda, apenas `className`s já deixados nos componentes para facilitar a estilização depois.

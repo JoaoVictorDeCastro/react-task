@@ -1,17 +1,15 @@
-/* Tokens de design extraídos do Figma (Header + HomePage) */
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap");
 
 :root {
-  /* Azul do header/hero, do mais saturado ao mais claro (degradê da home) */
+  /* Azul do header, do mais saturado ao mais claro (degradê da home) */
   --color-blue-strong: #a3d7eb;
   --color-blue-mid: #c7e6f2;
   --color-blue-soft: #dcf0f7;
 
-  /* Roxo/lilás do footer */
+  /* Roxo do footer */
   --color-lilac: #9697f8;
   --color-lilac-dark: #7d7ef0;
 
-  /* Acento usado no titulo "Reviews", links e estrelas */
   --color-accent: #2f6fa0;
   --color-accent-dark: #1f4f78;
 

@@ -1,6 +1,3 @@
-/* Estilos compartilhados por paginas que ainda nao tem um Figma dedicado,
-   usando os mesmos tokens extraidos do Header/Home para manter consistencia */
-
 .movies-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));

@@ -15,8 +15,8 @@ export function setToken(token) {
 
 /**
  * Faz uma requisição para a API.
- * @param {string} path - caminho relativo (ex: "/movies")
- * @param {object} options - { method, body, params, auth }
+ * @param {string} path 
+ * @param {object} options
  */
 export async function apiRequest(path, options = {}) {
   const { method = "GET", body, params, auth = false } = options;
@@ -50,7 +50,6 @@ export async function apiRequest(path, options = {}) {
     body: body ? JSON.stringify(body) : undefined,
   });
 
-  // 204 No Content - sem corpo de resposta
   if (response.status === 204) {
     return null;
   }

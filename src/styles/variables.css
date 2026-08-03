@@ -1,0 +1,37 @@
+/* Tokens de design extraídos do Figma (Header + HomePage) */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap");
+
+:root {
+  /* Azul do header/hero, do mais saturado ao mais claro (degradê da home) */
+  --color-blue-strong: #a3d7eb;
+  --color-blue-mid: #c7e6f2;
+  --color-blue-soft: #dcf0f7;
+
+  /* Roxo/lilás do footer */
+  --color-lilac: #9697f8;
+  --color-lilac-dark: #7d7ef0;
+
+  /* Acento usado no titulo "Reviews", links e estrelas */
+  --color-accent: #2f6fa0;
+  --color-accent-dark: #1f4f78;
+
+  --color-danger: #e0483e;
+  --color-success: #2fb371;
+
+  --color-text: #23262b;
+  --color-text-muted: #6b7480;
+  --color-white: #ffffff;
+
+  --font-display: "Poppins", "Inter", sans-serif;
+  --font-body: "Inter", sans-serif;
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 6px 20px rgba(35, 38, 43, 0.08);
+  --shadow-header: 0 2px 10px rgba(35, 38, 43, 0.08);
+
+  --header-height: 68px;
+}

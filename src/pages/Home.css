@@ -1,0 +1,108 @@
+.home-page {
+  background: linear-gradient(
+    180deg,
+    var(--color-blue-mid) 0%,
+    var(--color-blue-soft) 22%,
+    var(--color-white) 45%
+  );
+  padding-bottom: 32px;
+}
+
+.hero-banner {
+  position: relative;
+}
+
+.hero-banner-link {
+  display: block;
+  position: relative;
+}
+
+.hero-banner img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+
+.hero-banner-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 40px 28px 20px;
+  background: linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.75));
+  color: var(--color-white);
+}
+
+.hero-banner-overlay h2 {
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.hero-banner-overlay span {
+  font-size: 0.85rem;
+  opacity: 0.85;
+}
+
+.hero-dots {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 6px;
+}
+
+.hero-dots button {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.5);
+  padding: 0;
+}
+
+.hero-dots button.active {
+  background: var(--color-white);
+  width: 20px;
+  border-radius: var(--radius-pill);
+}
+
+.random-reviews {
+  padding: 30px 28px 0;
+}
+
+.random-reviews h3 {
+  text-align: center;
+  color: var(--color-accent);
+  font-size: 1.3rem;
+  font-weight: 700;
+  border-bottom: 3px solid var(--color-accent);
+  display: block;
+  width: fit-content;
+  margin: 0 auto 20px;
+  padding-bottom: 4px;
+}
+
+.reviews-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.page-loading,
+.page-error {
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--color-text-muted);
+}
+
+@media (max-width: 720px) {
+  .hero-banner img {
+    height: 220px;
+  }
+  .random-reviews {
+    padding: 24px 16px 0;
+  }
+}

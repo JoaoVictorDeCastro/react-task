@@ -1,0 +1,125 @@
+.review-card {
+  display: flex;
+  gap: 14px;
+  background: var(--color-white);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  padding: 14px;
+}
+
+.review-poster {
+  flex-shrink: 0;
+}
+
+.review-poster img {
+  width: 64px;
+  height: 92px;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+}
+
+.review-body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.review-movie-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.review-movie-title {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--color-danger);
+}
+
+.review-movie-year {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.review-rating {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--color-success);
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.review-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.review-user {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.review-user img,
+.avatar-initials {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.avatar-initials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-blue-soft);
+  color: var(--color-accent-dark);
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.avatar-initials.large {
+  width: 72px;
+  height: 72px;
+  font-size: 1.4rem;
+}
+
+.review-text {
+  font-size: 0.85rem;
+  color: var(--color-text);
+  margin: 0;
+  line-height: 1.4;
+}
+
+.review-date {
+  font-size: 0.72rem;
+  color: var(--color-text-muted);
+}
+
+.review-owner-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.review-owner-actions button {
+  border: none;
+  background: var(--color-blue-soft);
+  color: var(--color-accent-dark);
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+}
+
+.review-owner-actions button:last-child {
+  background: rgba(224, 72, 62, 0.12);
+  color: var(--color-danger);
+}

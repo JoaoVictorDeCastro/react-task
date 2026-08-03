@@ -1,0 +1,36 @@
+.movie-carousel {
+  padding: 22px 28px 6px;
+}
+
+.movie-carousel h3 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--color-text);
+  padding-bottom: 6px;
+  border-bottom: 2px solid var(--color-blue-strong);
+  display: inline-block;
+  margin-bottom: 14px;
+}
+
+.carousel-track {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding-bottom: 6px;
+  scrollbar-width: thin;
+}
+
+.carousel-track::-webkit-scrollbar {
+  height: 6px;
+}
+
+.carousel-track::-webkit-scrollbar-thumb {
+  background: var(--color-blue-strong);
+  border-radius: var(--radius-pill);
+}
+
+@media (max-width: 720px) {
+  .movie-carousel {
+    padding: 18px 16px 6px;
+  }
+}

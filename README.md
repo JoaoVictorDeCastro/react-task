@@ -7,7 +7,17 @@ npm install
 npm run dev
 ```
 
-A API usada é `https://tarefaapi.onrender.com/api/v1`.
+A API usada é `https://tarefaapi.onrender.com/api/v1` 
+
+## Ícones (lucide-react)
+
+Os ícones do Header (busca, conta, favoritos, assistidos, avaliações, sair) e do logo vêm da biblioteca [`lucide-react`](https://lucide.dev), um pacote de ícones SVG open-source. Ela já está listada em `package.json`, então um `npm install` normal resolve — se precisar instalar isolada, é só `npm install lucide-react`.
+
+```jsx
+import { Heart, Eye, Star } from "lucide-react";
+
+<Heart size={16} />
+```
 
 ## Estrutura
 

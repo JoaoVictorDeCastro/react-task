@@ -1,0 +1,148 @@
+.site-header {
+  height: var(--header-height);
+  padding: 0 28px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  background: var(--color-blue-strong);
+  box-shadow: var(--shadow-header);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--color-accent-dark);
+  flex-shrink: 0;
+}
+
+.logo-highlight {
+  color: var(--color-white);
+}
+
+.nav-bar {
+  display: flex;
+  gap: 18px;
+  font-weight: 500;
+  font-size: 0.92rem;
+  color: var(--color-accent-dark);
+}
+
+.nav-bar a:hover {
+  color: var(--color-white);
+}
+
+.header-search {
+  flex: 1;
+  max-width: 420px;
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--color-white);
+  border-radius: var(--radius-pill);
+  padding: 8px 16px;
+}
+
+.header-search-icon {
+  color: var(--color-text-muted);
+  flex-shrink: 0;
+}
+
+.header-search input {
+  border: none;
+  outline: none;
+  flex: 1;
+  font-size: 0.9rem;
+  background: transparent;
+}
+
+.header-account {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.account-trigger {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: none;
+  background: var(--color-white);
+  color: var(--color-accent-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.account-trigger:hover {
+  background: var(--color-blue-soft);
+}
+
+.header-auth-links {
+  display: flex;
+  gap: 14px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.header-auth-links a {
+  color: var(--color-accent-dark);
+}
+
+.account-dropdown {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  background: var(--color-white);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  min-width: 190px;
+  overflow: hidden;
+  padding: 6px 0;
+}
+
+.account-dropdown li a,
+.account-dropdown li button.logout-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 18px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--color-text);
+  width: 100%;
+  background: none;
+  border: none;
+  text-align: left;
+}
+
+.account-dropdown li a:hover,
+.account-dropdown li button.logout-item:hover {
+  background: var(--color-blue-soft);
+}
+
+.account-dropdown .dropdown-divider {
+  height: 1px;
+  background: rgba(35, 38, 43, 0.08);
+  margin: 4px 0;
+}
+
+.account-dropdown li button.logout-item {
+  color: var(--color-danger);
+}
+
+@media (max-width: 720px) {
+  .nav-bar {
+    display: none;
+  }
+  .site-header {
+    gap: 12px;
+    padding: 0 16px;
+  }
+}

@@ -1,6 +1,6 @@
 # Film{IN}hos
 
-Aplicação React (funcionalidades apenas, sem estilização ainda) para a tarefa inspirada no Letterboxd.
+Aplicação React para a tarefa inspirada no Letterboxd.
 
 ## Como rodar
 
